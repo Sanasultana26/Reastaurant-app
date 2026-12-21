@@ -1,0 +1,320 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Header */
+.header {
+  width: 100%;
+  height: 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 25px;
+  background-color: #701F32;
+}
+
+/* Restaurant Logo */
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  width: 110px;
+  height: 7%;
+  border-radius: 50%;
+  margin-right: 10px;
+  margin-top: 10px;
+  object-fit: contain;
+}
+
+/* Navigation Bar */
+.navbar {
+  display: flex;
+  align-items: center;
+}
+
+.nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.nav > li {
+  color: #FFFFFF;
+  cursor: pointer;
+  padding: 10px 15px;
+  border-radius: 5px;
+  transition: 0.3s ease;
+}
+
+.nav > li:hover {
+  background-color: #FFC107;
+  color: #701F32;
+}
+
+/* Delivery Location */
+.location {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #FFFFFF;
+}
+
+#location-icon {
+  width: 25px;
+  height: 25px;
+  object-fit: contain;
+}
+
+.location > ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 13px;
+}
+
+.location > ul li:last-child {
+  color: #FFC107;
+  font-weight: bold;
+}
+
+/* Shopping Cart */
+.cartLogo {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.cartLogo > img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+/* Body */
+body {
+  background-color: #FFFFFF;
+}
+
+/* Search Bar */
+.search-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  background-color: #701F32;
+  gap: 10px;
+}
+
+.search-container input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #FFC107;
+  border-radius: 8px;
+  margin-top: 10px;
+  outline: none;
+  background: #FFFFFF;
+  color: #701F32;
+}
+
+.search-container input:focus {
+  border: 2px solid #FFC107;
+}
+
+.search-container button {
+  padding: 13px 25px;
+  background-color: #FFC107;
+  color: #701F32;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.search-container button:hover {
+  background-color: #FFFFFF;
+  color: #701F32;
+}
+
+.banner > img{
+  width: 100vw;
+  height: 500px;
+  object-fit: cover;
+}
+
+
+
+.card {
+  width: 250px;
+  height: fit-content;
+  cursor: pointer;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+  background-color: #FFFFFF;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: 0.1s ease;
+  margin: 10px;
+}
+
+.card:hover {
+  transform: scale(0.95);
+  box-shadow: 0 6px 15px rgba(112, 31, 50, 0.2);
+}
+
+/* Restaurant Image */
+.card-icon {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  cursor: pointer;
+}
+
+/* Restaurant Name */
+
+/* Restaurant Name */
+.resName {
+  width: 100%;
+  padding: 8px 10px;
+  color: #701F32;
+  font-family: Georgia, serif;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+/* Restaurant Rating */
+.resRating {
+  width: 100%;
+  color: #333333;
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+  font-weight: 600;
+  margin-left: 10px;
+  padding: 5px;
+}
+
+/* Restaurant Price */
+.resPrice {
+  width: 100%;
+  padding: 5px;
+  color: #333333;
+  font-size: 14px;
+  font-family: "Trebuchet MS", sans-serif;
+  font-weight: 500;
+  margin-left: 10px;
+}
+
+/* Restaurant Time */
+.resTime {
+  width: 100%;
+  padding: 5px;
+  color: #333333;
+  font-size: 14px;
+  font-family: Verdana, sans-serif;
+  font-weight: 500;
+  margin-left: 10px;
+}
+
+/* Restaurant Cuisine */
+.resCuisine {
+  width: 100%;
+  padding: 5px;
+  color: #555555;
+  font-size: 14px;
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  margin-left: 10px;
+}
+
+
+.restaurant-list{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Footer */
+.footer {
+  width: 100%;
+  background-color: #701F32;
+  color: #FFFFFF;
+  padding: 35px 40px 15px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+/* About Section */
+.footer{
+  width: 100%;
+}
+
+.footer h2 {
+  color: #FFC107;
+  font-family: Georgia, serif;
+  font-size: 25px;
+  margin-bottom: 15px;
+}
+
+.footer-about p {
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Footer Headings */
+.footer-links h3,
+.footer-contact h3 {
+  color: #FFC107;
+  font-family: Georgia, serif;
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+/* Quick Links */
+.footer-links ul {
+  list-style: none;
+}
+
+.footer-links ul li {
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.footer-links ul li:hover {
+  color: #FFC107;
+  padding-left: 5px;
+}
+
+/* Contact */
+.footer-contact p {
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+/* Copyright */
+.footer-bottom {
+  width: 100%;
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  padding-top: 15px;
+  margin-top: 10px;
+  font-size: 13px;
+}
