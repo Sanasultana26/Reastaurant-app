@@ -1,8 +1,22 @@
+html, body, #root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+
 
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+
 }
 
 /* Header */
@@ -72,6 +86,7 @@
   width: 25px;
   height: 25px;
   object-fit: contain;
+  border-radius: 50%;
 }
 
 .location > ul {
@@ -103,17 +118,19 @@
 
 /* Body */
 body {
-  background-color: #FFFFFF;
+ background-color:#FFF9E6
 }
 
 /* Search Bar */
 .search-container {
+  width: 100%;
   display: flex;
   justify-content: center;
   align-items: center;
   padding: 10px;
   background-color: #701F32;
   gap: 10px;
+  
 }
 
 .search-container input {
@@ -123,8 +140,11 @@ body {
   border-radius: 8px;
   margin-top: 10px;
   outline: none;
-  background: #FFFFFF;
+  background-color: #FFFFFF;
   color: #701F32;
+  flex: 1;
+  min-width: 300px;
+
 }
 
 .search-container input:focus {
@@ -147,25 +167,19 @@ body {
   color: #701F32;
 }
 
-.banner > img{
-  width: 100vw;
-  height: 500px;
-  object-fit: cover;
-}
-
-
-
 .card {
-  width: 250px;
+  width: 300px;
   height: fit-content;
   cursor: pointer;
+  border: 1px solid #EDEDED;
   border-radius: 12px;
   overflow: hidden;
   position: relative;
-  background-color: #FFFFFF;
+  background-color:#FFFFFF;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
   transition: 0.1s ease;
   margin: 10px;
+  object-fit: cover;
 }
 
 .card:hover {
