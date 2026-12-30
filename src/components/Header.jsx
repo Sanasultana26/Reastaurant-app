@@ -11,7 +11,7 @@ const Header = () => {
 
     <div className="navbar">
       <ul className="nav">
-        <li>Home</li>
+        Home
         <li>Menu</li>
         <li>About</li>
         <li>Contact</li>
