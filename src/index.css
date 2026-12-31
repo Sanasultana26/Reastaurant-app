@@ -698,3 +698,133 @@ body {
     padding: 10px 24px 50px;
   }
 }
+
+/* Contact Page */
+.contact-page {
+  min-height: 600px;
+  display: grid;
+  place-items: center;
+  padding: 60px 24px;
+  background: #FFF9E6;
+  color: #701F32;
+  font-family: Arial, sans-serif;
+}
+
+.contact-card {
+  width: 100%;
+  max-width: 950px;
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 50px;
+  padding: 50px;
+  border-radius: 16px;
+  background: #FFFFFF;
+  box-shadow: 0 12px 30px rgba(112, 31, 50, 0.12);
+}
+
+.contact-eyebrow {
+  margin-bottom: 12px;
+  color: #B08A17;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+}
+
+.contact-info h1 {
+  margin-bottom: 16px;
+  font-family: Georgia, serif;
+  font-size: clamp(36px, 5vw, 52px);
+  line-height: 1.05;
+}
+
+.contact-info > p:not(.contact-eyebrow) {
+  color: #555555;
+  line-height: 1.7;
+}
+
+.contact-details {
+  display: grid;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.contact-details p {
+  display: grid;
+  gap: 4px;
+}
+
+.contact-details strong {
+  color: #B08A17;
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+.contact-details span {
+  font-weight: bold;
+}
+
+.contact-form {
+  display: grid;
+  align-content: start;
+  gap: 10px;
+}
+
+.contact-form label {
+  margin-top: 6px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #DCCFA8;
+  border-radius: 8px;
+  background: #FFFDF7;
+  color: #701F32;
+  font: inherit;
+  outline: none;
+  resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #FFC107;
+  box-shadow: 0 0 0 3px rgba(255, 193, 7, 0.18);
+}
+
+.contact-form button {
+  margin-top: 10px;
+  padding: 13px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #701F32;
+  color: #FFFFFF;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background: #FFC107;
+  color: #701F32;
+}
+
+.contact-form button:focus-visible {
+  outline: 3px solid rgba(255, 193, 7, 0.55);
+  outline-offset: 2px;
+}
+
+@media (max-width: 760px) {
+  .contact-page {
+    padding: 35px 16px;
+  }
+
+  .contact-card {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding: 30px 22px;
+  }
+}

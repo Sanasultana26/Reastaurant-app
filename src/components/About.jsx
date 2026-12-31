@@ -1,12 +1,6 @@
-import Header from "./Header";
-import Footer from "./Footer";
-
 const About = () => {
   return (
-    <div className="app">
-      <Header />
-
-      <main className="about-page">
+    <main className="about-page">
         <section className="about-hero">
           <div className="about-hero-copy">
             <p className="about-eyebrow">About Royal Bites</p>
@@ -53,10 +47,7 @@ const About = () => {
             <p>A simple experience from the first search to the final bite.</p>
           </article>
         </section>
-      </main>
-
-      <Footer />
-    </div>
+    </main>
   );
 };
 

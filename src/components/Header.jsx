@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import {locationIcon,cartIcon,logo} from "../utils/constants"
 
 
@@ -11,10 +12,10 @@ const Header = () => {
 
     <div className="navbar">
       <ul className="nav">
-        Home
-        <li>Menu</li>
-        <li>About</li>
-        <li>Contact</li>
+        <Link to={"/home"}>Home</Link>   
+       <Link to={"/menu"}>Menu</Link>
+       <Link to={"/about"}>About</Link>
+       <Link to={"/contact"}>Contact</Link> 
       </ul>
 
     </div>
