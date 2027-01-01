@@ -3,6 +3,7 @@ import {locationIcon,cartIcon,logo} from "../utils/constants"
 
 
 const Header = () => {
+  
   return (
    <div className="header">
     <div className="logo-container">
@@ -12,10 +13,10 @@ const Header = () => {
 
     <div className="navbar">
       <ul className="nav">
-        <Link to={"/home"}>Home</Link>   
-       <Link to={"/menu"}>Menu</Link>
-       <Link to={"/about"}>About</Link>
-       <Link to={"/contact"}>Contact</Link> 
+        <li><Link to={"/home"}>Home</Link></li>
+        <li><Link to={"/menu"}>Menu</Link></li>
+        <li><Link to={"/about"}>About</Link></li>
+        <li><Link to={"/contact"}>Contact</Link> </li>
       </ul>
 
     </div>
